@@ -25,7 +25,7 @@ The default mapping toggles Ghostty with `PageDown`, and more app mappings can b
 
 ## Screenshots
 
-No screenshots yet. A settings-window screenshot can be added later.
+![AppHotkeyTool settings preview](docs/screenshots/hero.png)
 
 ## Requirements
 
@@ -35,14 +35,11 @@ No screenshots yet. A settings-window screenshot can be added later.
 
 ## Install
 
-Build a local app bundle:
+Download the latest release from GitHub:
 
-```sh
-scripts/package_app.sh
-open dist/快捷启动.app
-```
+[Download AppHotkeyTool-v0.1.0-macos-arm64.zip](https://github.com/prozacLaputa/AppHotkeyTool/releases/download/v0.1.0/AppHotkeyTool-v0.1.0-macos-arm64.zip)
 
-Then grant Accessibility permission in:
+Unzip it, drag `快捷启动.app` into Applications, and open it. Then grant Accessibility permission in:
 
 ```text
 System Settings -> Privacy & Security -> Accessibility

@@ -25,7 +25,7 @@
 
 ## 截图
 
-暂无截图。后续可补充主设置窗口截图。
+![快捷启动设置界面预览](docs/screenshots/hero.png)
 
 ## 环境要求
 
@@ -35,14 +35,11 @@
 
 ## 安装
 
-当前项目提供本地打包脚本：
+推荐从 GitHub Release 下载最新版：
 
-```sh
-scripts/package_app.sh
-open dist/快捷启动.app
-```
+[下载 AppHotkeyTool-v0.1.0-macos-arm64.zip](https://github.com/prozacLaputa/AppHotkeyTool/releases/download/v0.1.0/AppHotkeyTool-v0.1.0-macos-arm64.zip)
 
-首次运行后，请到：
+下载后解压，将 `快捷启动.app` 拖入“应用程序”文件夹并打开。首次运行后，请到：
 
 ```text
 系统设置 -> 隐私与安全性 -> 辅助功能
